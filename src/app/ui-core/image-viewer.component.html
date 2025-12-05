@@ -1,0 +1,60 @@
+@if (isOpen) {
+  <div
+    class="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-95 backdrop-blur-sm"
+    (click)="close()"
+  >
+  <!-- Close button -->
+  <button
+    (click)="close()"
+    class="absolute top-4 right-4 p-3 bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full transition-all duration-200 z-10"
+    aria-label="Close viewer"
+  >
+    <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+    </svg>
+  </button>
+
+  <!-- Previous button -->
+  @if (images && images.length > 1) {
+    <button
+      (click)="previous($event)"
+      class="absolute left-4 p-3 bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full transition-all duration-200 z-10"
+      aria-label="Previous image"
+    >
+      <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+      </svg>
+    </button>
+  }
+
+  <!-- Next button -->
+  @if (images && images.length > 1) {
+    <button
+      (click)="next($event)"
+      class="absolute right-4 p-3 bg-white bg-opacity-20 hover:bg-opacity-30 rounded-full transition-all duration-200 z-10"
+      aria-label="Next image"
+    >
+      <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+      </svg>
+    </button>
+  }
+
+  <!-- Image counter -->
+  @if (images && images.length > 1) {
+    <div class="absolute bottom-4 left-1/2 transform -translate-x-1/2 px-4 py-2 bg-white bg-opacity-20 rounded-full text-white text-sm">
+      {{ currentIndex + 1 }} / {{ images.length }}
+    </div>
+  }
+
+  <!-- Image -->
+  <div class="max-w-[95vw] max-h-[95vh] flex items-center justify-center" (click)="$event.stopPropagation()">
+    <img
+      [src]="getCurrentImage()"
+      [alt]="'Image ' + (currentIndex + 1)"
+      class="max-w-full max-h-[95vh] object-contain animate-fade-in"
+    />
+  </div>
+  </div>
+}
+

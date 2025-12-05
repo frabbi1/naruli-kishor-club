@@ -1,0 +1,170 @@
+<div class="bg-white">
+  <!-- About Section -->
+  <section class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-2">{{ clubInfo?.aboutTitle }}</h2>
+        <p class="text-2xl md:text-3xl font-bold text-gray-700 mb-6 bengali">{{ clubInfo?.aboutTitleBengali }}</p>
+        <p class="text-lg text-gray-700 mb-4 leading-relaxed">
+          {{ clubInfo?.description }}
+        </p>
+        <p class="text-lg text-gray-700 bengali leading-relaxed">
+          {{ clubInfo?.descriptionBengali }}
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+          @for (feature of clubInfo?.features; track feature.id) {
+            <div class="text-center">
+              <div class="w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4"
+                   [ngClass]="getFeatureColorClass(feature.id)">
+                <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  @if (feature.icon === 'users') {
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                  }
+                  @if (feature.icon === 'lightbulb') {
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                  }
+                  @if (feature.icon === 'heart') {
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                  }
+                </svg>
+              </div>
+              <h3 class="text-xl font-semibold mb-2">{{ feature.title }}</h3>
+              <p class="text-sm text-gray-600 mb-2 bengali">{{ feature.titleBengali }}</p>
+              <p class="text-gray-600">{{ feature.description }}</p>
+              <p class="text-sm text-gray-600 bengali">{{ feature.descriptionBengali }}</p>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-16 md:py-24 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-2">{{ clubInfo?.testimonialsTitle }}</h2>
+      <p class="text-xl font-bold text-center text-gray-700 mb-4 bengali">{{ clubInfo?.testimonialsTitleBengali }}</p>
+      <p class="text-center text-gray-600 mb-2">{{ clubInfo?.testimonialsSubtitle }}</p>
+      <p class="text-center text-gray-600 mb-12 bengali">{{ clubInfo?.testimonialsSubtitleBengali }}</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
+        @for (testimonial of testimonials; track testimonial.name) {
+          <app-card shadow="lg" class="text-center flex">
+          <div class="flex flex-col items-center w-full">
+            <!-- Avatar -->
+            <div class="w-24 h-24 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center mb-6 flex-shrink-0">
+              <span class="text-3xl text-white font-bold">
+                {{ getInitials(testimonial.name) }}
+              </span>
+            </div>
+            
+            <!-- Message Section - Fixed Height -->
+            <div class="mb-6">
+              <p class="text-gray-700 italic mb-4 leading-relaxed line-clamp-4" style="min-height: 6.5rem;">
+                "{{ testimonial.message }}"
+              </p>
+              <p class="text-gray-700 italic leading-relaxed bengali text-sm line-clamp-3" style="min-height: 4.2rem;">
+                "{{ testimonial.messageBengali }}"
+              </p>
+            </div>
+            
+            <!-- Spacer to push author to bottom -->
+            <div class="flex-grow"></div>
+            
+            <!-- Author Info - Fixed at Bottom -->
+            <div class="mt-auto pt-4">
+              <h4 class="font-semibold text-gray-900 mb-1">{{ testimonial.name }}</h4>
+              <p class="text-sm text-gray-600 mb-0.5">{{ testimonial.designation }}</p>
+              <p class="text-sm text-gray-600 bengali">{{ testimonial.designationBengali }}</p>
+            </div>
+          </div>
+          </app-card>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Recent Activities Preview -->
+  <section class="py-16 md:py-24 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center mb-12">
+        <div>
+          <h2 class="text-3xl md:text-4xl font-bold text-gray-900">{{ clubInfo?.recentActivitiesTitle }}</h2>
+          <p class="text-xl font-bold text-gray-700 bengali">{{ clubInfo?.recentActivitiesTitleBengali }}</p>
+        </div>
+        <a
+          routerLink="/activities"
+          class="text-primary hover:text-primary-dark font-semibold flex items-center gap-2 transition-colors"
+        >
+          {{ clubInfo?.viewAllText }}
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        @for (activity of recentActivities; track activity.id) {
+          <app-card
+            [hoverable]="true"
+            [noPadding]="true"
+            shadow="lg"
+            (click)="navigateToActivity(activity.id)"
+            class="cursor-pointer flex flex-col h-full"
+          >
+          <!-- Cover Photo -->
+          <div class="aspect-video bg-gradient-to-br from-gray-200 to-gray-300 relative overflow-hidden flex-shrink-0">
+            <div class="absolute inset-0 flex items-center justify-center">
+              <svg class="w-16 h-16 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+            </div>
+          </div>
+          
+          <!-- Content -->
+          <div class="p-6 flex flex-col flex-grow">
+            <!-- Title - Fixed Height -->
+            <div class="mb-3">
+              <h3 class="text-xl font-bold text-gray-900 mb-2 line-clamp-2 min-h-[3.5rem]">{{ activity.title }}</h3>
+              <p class="text-sm text-gray-600 bengali line-clamp-1">{{ activity.titleBengali }}</p>
+            </div>
+            
+            <!-- Description - Fixed Height -->
+            <p class="text-gray-700 mb-4 line-clamp-3 min-h-[4.5rem]">{{ activity.shortDescription }}</p>
+            
+            <!-- Spacer -->
+            <div class="flex-grow"></div>
+            
+            <!-- Footer -->
+            <div class="flex items-center justify-between mt-auto">
+              <span class="text-sm text-gray-500 truncate">{{ formatDate(activity.date) }}</span>
+              <span
+                class="px-3 py-1 rounded-full text-xs font-semibold flex-shrink-0 ml-2"
+                [ngClass]="getActivityTypeClass(activity.type)"
+              >
+                {{ activity.type }}
+              </span>
+            </div>
+          </div>
+          </app-card>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="py-16 md:py-24 bg-gradient-to-br from-primary to-secondary text-white">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-2">{{ clubInfo?.ctaTitle }}</h2>
+      <p class="text-xl font-bold mb-4 opacity-90 bengali">{{ clubInfo?.ctaTitleBengali }}</p>
+      <p class="text-xl mb-2 opacity-90">{{ clubInfo?.ctaSubtitle }}</p>
+      <p class="text-lg mb-8 opacity-80 bengali">{{ clubInfo?.ctaSubtitleBengali }}</p>
+      <app-button
+        variant="accent"
+        size="lg"
+        (click)="navigateToJoin()"
+      >
+        {{ clubInfo?.ctaButtonText }}
+      </app-button>
+    </div>
+  </section>
+</div>
+

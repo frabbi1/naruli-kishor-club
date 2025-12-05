@@ -1,0 +1,89 @@
+{
+  "members": {
+    "title": "Our Members",
+    "titleBengali": "আমাদের সদস্যরা",
+    "subtitle": "Meet the dedicated individuals who make our club special",
+    "subtitleBengali": "আমাদের ক্লাবকে বিশেষ করে তোলে এমন নিবেদিত ব্যক্তিদের সাথে দেখা করুন",
+    "memberSinceLabel": "Member Since:",
+    "memberSinceLabelBengali": "সদস্য যেহেতু:",
+    "noMembersMessage": "No Members Yet",
+    "noMembersMessageBengali": "এখনো কোন সদস্য নেই",
+    "noMembersDescription": "Member information will appear here.",
+    "noMembersDescriptionBengali": "সদস্য তথ্য এখানে প্রদর্শিত হবে।"
+  },
+  "activities": {
+    "title": "Our Activities",
+    "titleBengali": "আমাদের কার্যক্রম",
+    "subtitle": "Explore our ongoing and past initiatives",
+    "subtitleBengali": "আমাদের চলমান এবং অতীত উদ্যোগ অন্বেষণ করুন",
+    "filterAll": "All Activities",
+    "filterAllBengali": "সকল কার্যক্রম",
+    "filterCurrent": "Current",
+    "filterCurrentBengali": "চলমান",
+    "filterFuture": "Upcoming",
+    "filterFutureBengali": "আসন্ন",
+    "filterPast": "Past",
+    "filterPastBengali": "অতীত",
+    "viewDetailsButton": "View Details",
+    "viewDetailsButtonBengali": "বিস্তারিত দেখুন",
+    "noActivitiesMessage": "No Activities Found",
+    "noActivitiesMessageBengali": "কোন কার্যক্রম পাওয়া যায়নি",
+    "noActivitiesDescription": "No {type} activities at the moment.",
+    "noActivitiesDescriptionBengali": "এই মুহূর্তে কোন {type} কার্যক্রম নেই।"
+  },
+  "activityDetail": {
+    "backButton": "Back to Activities",
+    "backButtonBengali": "কার্যক্রমে ফিরে যান",
+    "aboutTitle": "About This Activity",
+    "aboutTitleBengali": "এই কার্যক্রম সম্পর্কে",
+    "photoGalleryTitle": "Photo Gallery",
+    "photoGalleryTitleBengali": "ফটো গ্যালারি",
+    "loadingMessage": "Loading activity details...",
+    "loadingMessageBengali": "কার্যক্রমের বিবরণ লোড হচ্ছে..."
+  },
+  "join": {
+    "title": "Join Our Club",
+    "titleBengali": "আমাদের ক্লাবে যোগ দিন",
+    "subtitle": "Become a part of our growing community",
+    "subtitleBengali": "আমাদের ক্রমবর্ধমান সম্প্রদায়ের একটি অংশ হন",
+    "formTitle": "Membership Application",
+    "formTitleBengali": "সদস্যপদ আবেদন",
+    "formDescription": "Fill out the form below to submit your membership request. We'll get back to you soon!",
+    "formDescriptionBengali": "সদস্যপদ অনুরোধ জমা দিতে নিচের ফর্মটি পূরণ করুন। আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব!",
+    "submitButton": "Submit Application",
+    "submitButtonBengali": "আবেদন জমা দিন",
+    "submittingButton": "Submitting...",
+    "submittingButtonBengali": "জমা দেওয়া হচ্ছে...",
+    "successTitle": "Application Submitted!",
+    "successTitleBengali": "আবেদন জমা দেওয়া হয়েছে!",
+    "successMessage": "Thank you for your interest in joining our club.",
+    "successMessageBengali": "আমাদের ক্লাবে যোগদানে আপনার আগ্রহের জন্য ধন্যবাদ।",
+    "successDescription": "We will review your application and contact you soon.",
+    "successDescriptionBengali": "আমরা আপনার আবেদন পর্যালোচনা করব এবং শীঘ্রই আপনার সাথে যোগাযোগ করব।",
+    "submitAnotherButton": "Submit Another Application",
+    "submitAnotherButtonBengali": "আরেকটি আবেদন জমা দিন",
+    "whatToExpectTitle": "What to Expect",
+    "whatToExpectTitleBengali": "কি আশা করা যায়",
+    "expectationSteps": [
+      {
+        "title": "Application Review",
+        "titleBengali": "আবেদন পর্যালোচনা",
+        "description": "Our team will review your application within 5-7 business days.",
+        "descriptionBengali": "আমাদের দল ৫-৭ কার্যদিবসের মধ্যে আপনার আবেদন পর্যালোচনা করবে।"
+      },
+      {
+        "title": "Contact",
+        "titleBengali": "যোগাযোগ",
+        "description": "We'll reach out via phone or email to discuss next steps.",
+        "descriptionBengali": "পরবর্তী পদক্ষেপ নিয়ে আলোচনা করতে আমরা ফোন বা ইমেইলের মাধ্যমে যোগাযোগ করব।"
+      },
+      {
+        "title": "Welcome",
+        "titleBengali": "স্বাগতম",
+        "description": "Upon approval, you'll be welcomed into our community!",
+        "descriptionBengali": "অনুমোদনের পরে, আপনাকে আমাদের সম্প্রদায়ে স্বাগত জানানো হবে!"
+      }
+    ]
+  }
+}
+

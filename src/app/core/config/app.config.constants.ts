@@ -1,0 +1,20 @@
+export const APP_CONFIG = {
+  SCROLL_BEHAVIOR: 'smooth' as ScrollBehavior,
+  HEADER_HEIGHT: 72,
+  Z_INDEX: {
+    HEADER: 40,
+    STICKY_FILTER: 30,
+    MODAL: 50,
+    IMAGE_VIEWER: 50
+  },
+  TRANSITIONS: {
+    DEFAULT_DURATION: 200,
+    SLOW_DURATION: 300,
+    ANIMATION_DURATION: 800
+  },
+  FORM: {
+    DEFAULT_TEXTAREA_ROWS: 4,
+    LARGE_TEXTAREA_ROWS: 5
+  }
+} as const;
+

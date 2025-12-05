@@ -1,0 +1,187 @@
+<div class="bg-white min-h-screen">
+      <!-- Page Header -->
+      <section class="bg-gradient-to-br from-primary to-secondary text-white py-16 md:py-24">
+        <div class="container mx-auto px-4 text-center">
+          <h1 class="text-4xl md:text-5xl font-bold mb-4">Our Activities</h1>
+          <p class="text-xl opacity-90">Explore our ongoing and past initiatives</p>
+          <p class="text-lg opacity-80 bengali mt-2">আমাদের চলমান এবং অতীত উদ্যোগ অন্বেষণ করুন</p>
+        </div>
+      </section>
+
+      <!-- Filter Tabs -->
+      <section class="py-8 bg-gray-50 sticky top-[72px] z-30 shadow-sm">
+        <div class="container mx-auto px-4">
+          <div class="flex flex-wrap justify-center gap-4">
+            <button
+              (click)="setFilter(ActivityType.CURRENT)"
+              [ngClass]="activeFilter === ActivityType.CURRENT ? 'bg-primary text-white' : 'bg-white text-gray-700 hover:bg-gray-100'"
+              class="px-6 py-3 rounded-lg font-medium transition-all duration-200 shadow-md"
+            >
+              Current
+            </button>
+            <button
+              (click)="setFilter(ActivityType.FUTURE)"
+              [ngClass]="activeFilter === ActivityType.FUTURE ? 'bg-primary text-white' : 'bg-white text-gray-700 hover:bg-gray-100'"
+              class="px-6 py-3 rounded-lg font-medium transition-all duration-200 shadow-md"
+            >
+              Upcoming
+            </button>
+            <button
+              (click)="setFilter(ActivityType.PAST)"
+              [ngClass]="activeFilter === ActivityType.PAST ? 'bg-primary text-white' : 'bg-white text-gray-700 hover:bg-gray-100'"
+              class="px-6 py-3 rounded-lg font-medium transition-all duration-200 shadow-md"
+            >
+              Past
+            </button>
+            <button
+              (click)="setFilter(ActivityType.ALL)"
+              [ngClass]="activeFilter === ActivityType.ALL ? 'bg-primary text-white' : 'bg-white text-gray-700 hover:bg-gray-100'"
+              class="px-6 py-3 rounded-lg font-medium transition-all duration-200 shadow-md"
+            >
+              All Activities
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Activities Grid -->
+      <section class="py-16 md:py-24">
+        <div class="container mx-auto px-4">
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            @for (activity of paginatedActivities; track activity.id) {
+              <app-card
+                [hoverable]="true"
+                [noPadding]="true"
+                shadow="lg"
+                (click)="navigateToActivity(activity.id)"
+                class="cursor-pointer flex flex-col h-full"
+              >
+              <!-- Cover Photo Placeholder -->
+              <div class="aspect-video bg-gradient-to-br from-gray-200 to-gray-300 relative overflow-hidden flex-shrink-0">
+                <div class="absolute inset-0 flex items-center justify-center">
+                  <svg class="w-16 h-16 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <!-- Activity Type Badge -->
+                <div class="absolute top-4 right-4">
+                  <span
+                    class="px-3 py-1 rounded-full text-xs font-semibold shadow-lg"
+                    [ngClass]="getActivityTypeClass(activity.type)"
+                  >
+                    {{ activity.type }}
+                  </span>
+                </div>
+              </div>
+
+              <!-- Activity Info -->
+              <div class="p-6 flex flex-col flex-grow">
+                <!-- Title Section - Fixed Height -->
+                <div class="mb-3">
+                  <h3 class="text-xl font-bold text-gray-900 mb-2 line-clamp-2 min-h-[3.5rem]">{{ activity.title }}</h3>
+                  @if (activity.titleBengali) {
+                    <p class="text-sm text-gray-600 bengali line-clamp-1">
+                      {{ activity.titleBengali }}
+                    </p>
+                  }
+                </div>
+
+                <!-- Description Section - Fixed Height -->
+                <div class="mb-4">
+                  <p class="text-gray-700 mb-2 line-clamp-2 min-h-[3rem]">{{ activity.shortDescription }}</p>
+                  @if (activity.shortDescriptionBengali) {
+                    <p class="text-gray-600 text-sm line-clamp-2 bengali min-h-[2.5rem]">
+                      {{ activity.shortDescriptionBengali }}
+                    </p>
+                  }
+                </div>
+
+                <!-- Spacer to push content to bottom -->
+                <div class="flex-grow"></div>
+
+                <!-- Date and Location -->
+                <div class="space-y-2 mb-4">
+                  <div class="flex items-center text-sm text-gray-600">
+                    <svg class="w-4 h-4 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                    </svg>
+                    <span class="truncate">{{ formatDate(activity.date) }}</span>
+                  </div>
+                  @if (activity.location) {
+                    <div class="flex items-center text-sm text-gray-600">
+                      <svg class="w-4 h-4 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                      </svg>
+                      <span class="truncate">{{ activity.location }}</span>
+                    </div>
+                  }
+                </div>
+
+                <!-- View Details Button -->
+                <app-button variant="outline" size="sm" [fullWidth]="true">
+                  View Details
+                </app-button>
+              </div>
+              </app-card>
+            }
+          </div>
+
+          <!-- Empty State -->
+          @if (paginatedActivities.length === 0) {
+            <div class="text-center py-16">
+            <svg class="w-24 h-24 text-gray-300 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+            </svg>
+            <h3 class="text-xl font-semibold text-gray-600 mb-2">No Activities Found</h3>
+            <p class="text-gray-500">No {{ activeFilter !== 'all' ? activeFilter : '' }} activities at the moment.</p>
+            </div>
+          }
+
+          <!-- Pagination -->
+          @if (totalPages > 1) {
+            <div class="flex justify-center items-center gap-2 mt-12">
+            <!-- Previous Button -->
+            <button
+              (click)="previousPage()"
+              [disabled]="currentPage === 1"
+              class="px-4 py-2 rounded-lg border-2 border-gray-300 text-gray-700 font-medium transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-100 disabled:hover:bg-white"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+              </svg>
+            </button>
+
+            <!-- Page Numbers -->
+            @for (page of getPageNumbers(); track page) {
+              <button
+                (click)="goToPage(page)"
+                [ngClass]="currentPage === page ? 'bg-primary text-white' : 'bg-white text-gray-700 hover:bg-gray-100'"
+                class="px-4 py-2 rounded-lg border-2 border-gray-300 font-medium transition-all duration-200 min-w-[44px]"
+              >
+                {{ page }}
+              </button>
+            }
+
+            <!-- Next Button -->
+            <button
+              (click)="nextPage()"
+              [disabled]="currentPage === totalPages"
+              class="px-4 py-2 rounded-lg border-2 border-gray-300 text-gray-700 font-medium transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed hover:bg-gray-100 disabled:hover:bg-white"
+            >
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+            </div>
+          }
+
+          <!-- Page Info -->
+          @if (totalPages > 1) {
+            <div class="text-center mt-4 text-gray-600">
+              Showing {{ getStartItem() }}-{{ getEndItem() }} of {{ filteredActivities.length }} activities
+            </div>
+          }
+        </div>
+      </section>
+    </div>

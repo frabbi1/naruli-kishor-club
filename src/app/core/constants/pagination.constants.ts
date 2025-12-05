@@ -1,0 +1,6 @@
+export const PAGINATION_CONSTANTS = {
+  ITEMS_PER_PAGE: 6,
+  MAX_VISIBLE_PAGES: 5,
+  INITIAL_PAGE: 1
+} as const;
+

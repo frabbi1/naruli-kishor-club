@@ -1,0 +1,36 @@
+[
+  {
+    "id": "1",
+    "name": "Dr. Abdul Rahman",
+    "nameBengali": "ডা. আব্দুল রহমান",
+    "designation": "Professor, Dhaka University",
+    "designationBengali": "অধ্যাপক, ঢাকা বিশ্ববিদ্যালয়",
+    "photo": "/assets/images/home/testimonial-1.jpg",
+    "message": "Naruli Kishore Club has been instrumental in shaping the youth of our community. Their dedication to social welfare and cultural preservation is truly commendable.",
+    "messageBengali": "নারুলি কিশোর ক্লাব আমাদের সমাজের যুবকদের গঠনে গুরুত্বপূর্ণ ভূমিকা পালন করেছে। সামাজিক কল্যাণ এবং সাংস্কৃতিক সংরক্ষণে তাদের নিবেদন সত্যিই প্রশংসনীয়।",
+    "order": 1
+  },
+  {
+    "id": "2",
+    "name": "Fatima Begum",
+    "nameBengali": "ফাতিমা বেগম",
+    "designation": "Social Worker & Activist",
+    "designationBengali": "সমাজসেবক ও কর্মী",
+    "photo": "/assets/images/home/testimonial-2.jpg",
+    "message": "The club's initiatives have brought positive change to countless lives. I'm proud to be associated with their noble cause.",
+    "messageBengali": "ক্লাবের উদ্যোগ অসংখ্য জীবনে ইতিবাচক পরিবর্তন এনেছে। তাদের মহৎ উদ্দেশ্যের সাথে যুক্ত থাকতে পেরে আমি গর্বিত।",
+    "order": 2
+  },
+  {
+    "id": "3",
+    "name": "Mohammad Karim",
+    "nameBengali": "মোহাম্মদ করিম",
+    "designation": "Business Leader & Philanthropist",
+    "designationBengali": "ব্যবসায়ী নেতা ও সমাজসেবক",
+    "photo": "/assets/images/home/testimonial-3.jpg",
+    "message": "A beacon of hope for our community. The club's commitment to excellence and service is an inspiration to all.",
+    "messageBengali": "আমাদের সমাজের জন্য আশার আলো। উৎকর্ষতা এবং সেবার প্রতি ক্লাবের প্রতিশ্রুতি সবার জন্য অনুপ্রেরণা।",
+    "order": 3
+  }
+]
+

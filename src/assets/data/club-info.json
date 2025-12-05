@@ -1,0 +1,63 @@
+{
+  "name": "Naruli Kishor Club",
+  "nameBengali": "নারুলি কিশোর ক্লাব",
+  "tagline": "Building Community, Creating Futures",
+  "taglineBengali": "সমাজ গড়ি, ভবিষ্যৎ তৈরি করি",
+  "description": "Naruli Kishore Club is a community organization dedicated to youth development, social welfare, and cultural preservation. Since our establishment, we have been committed to making a positive impact in our community through various activities and initiatives.",
+  "descriptionBengali": "নারুলি কিশোর ক্লাব একটি সামাজিক সংগঠন যা যুব উন্নয়ন, সামাজিক কল্যাণ এবং সাংস্কৃতিক সংরক্ষণে নিবেদিত। আমাদের প্রতিষ্ঠার পর থেকে, আমরা বিভিন্ন কার্যক্রম এবং উদ্যোগের মাধ্যমে আমাদের সমাজে ইতিবাচক প্রভাব ফেলতে প্রতিশ্রুতিবদ্ধ।",
+  "aboutTitle": "About Our Club",
+  "aboutTitleBengali": "আমাদের ক্লাব সম্পর্কে",
+  "features": [
+    {
+      "id": "1",
+      "icon": "lightbulb",
+      "title": "Youth Development",
+      "titleBengali": "যুব উন্নয়ন",
+      "description": "Empowering the next generation",
+      "descriptionBengali": "পরবর্তী প্রজন্মকে ক্ষমতায়ন করা"
+    },
+    {
+      "id": "2",
+      "icon": "users",
+      "title": "Community Focus",
+      "titleBengali": "সমাজ কেন্দ্রিক",
+      "description": "Building stronger communities together",
+      "descriptionBengali": "একসাথে শক্তিশালী সমাজ গড়ে তোলা"
+    },
+    {
+      "id": "3",
+      "icon": "heart",
+      "title": "Cultural Heritage",
+      "titleBengali": "সাংস্কৃতিক ঐতিহ্য",
+      "description": "Preserving our rich traditions",
+      "descriptionBengali": "আমাদের সমৃদ্ধ ঐতিহ্য সংরক্ষণ"
+    }
+  ],
+  "testimonialsTitle": "What People Say",
+  "testimonialsTitleBengali": "মানুষ যা বলে",
+  "testimonialsSubtitle": "Hear from our respected community members",
+  "testimonialsSubtitleBengali": "আমাদের সম্মানিত সমাজের সদস্যদের কাছ থেকে শুনুন",
+  "recentActivitiesTitle": "Recent Activities",
+  "recentActivitiesTitleBengali": "সাম্প্রতিক কার্যক্রম",
+  "viewAllText": "View All",
+  "viewAllTextBengali": "সব দেখুন",
+  "ctaTitle": "Ready to Join Us?",
+  "ctaTitleBengali": "আমাদের সাথে যোগ দিতে প্রস্তুত?",
+  "ctaSubtitle": "Become a part of our vibrant community and make a difference",
+  "ctaSubtitleBengali": "আমাদের প্রাণবন্ত সম্প্রদায়ের একটি অংশ হয়ে উঠুন এবং পরিবর্তন আনুন",
+  "ctaButtonText": "Join Now",
+  "ctaButtonTextBengali": "এখনই যোগ দিন",
+  "establishedYear": 1995,
+  "address": "Naruli Natun Para, Bogura",
+  "addressBengali": "নারুলি নতুন পাড়া, বগুড়া",
+  "contact": {
+    "email": "info@narulikishoreclub.org",
+    "phone": "+880 1234-567890"
+  },
+  "socialMedia": {
+    "facebook": "https://facebook.com/narulikishoreclub",
+    "twitter": "https://twitter.com/narulikishoreclub",
+    "instagram": "https://instagram.com/narulikishoreclub"
+  }
+}
+

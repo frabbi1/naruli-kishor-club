@@ -1,0 +1,171 @@
+<div class="bg-white min-h-screen">
+      <!-- Page Header -->
+      <section class="bg-gradient-to-br from-primary to-secondary text-white py-16 md:py-24">
+        <div class="container mx-auto px-4 text-center">
+          <h1 class="text-4xl md:text-5xl font-bold mb-2">{{ pageContent?.title }}</h1>
+          <p class="text-2xl md:text-3xl font-bold mb-4 bengali opacity-90">{{ pageContent?.titleBengali }}</p>
+          <p class="text-xl opacity-90">{{ pageContent?.subtitle }}</p>
+          <p class="text-lg opacity-80 bengali mt-2">{{ pageContent?.subtitleBengali }}</p>
+        </div>
+      </section>
+
+      <!-- Form Section -->
+      <section class="py-16 md:py-24">
+        <div class="container mx-auto px-4">
+          <div class="max-w-2xl mx-auto">
+            <app-card shadow="lg">
+              @if (!submitted) {
+                <div>
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-2">{{ pageContent?.formTitle }}</h2>
+                <p class="text-xl font-bold text-gray-700 mb-4 bengali">{{ pageContent?.formTitleBengali }}</p>
+                <p class="text-gray-600 mb-2">{{ pageContent?.formDescription }}</p>
+                <p class="text-gray-600 mb-8 bengali text-sm">{{ pageContent?.formDescriptionBengali }}</p>
+
+                <form (ngSubmit)="onSubmit()" #joinForm="ngForm" class="space-y-6">
+                  <!-- Name -->
+                  <app-input
+                    label="Full Name (English)"
+                    placeholder="Enter your full name"
+                    [(ngModel)]="formData.name"
+                    name="name"
+                    [required]="true"
+                    [error]="getFieldError('name')"
+                  ></app-input>
+
+                  <span class="block"></span>
+
+                  <app-input
+                    label="পূর্ণ নাম (বাংলা)"
+                    placeholder="আপনার পূর্ণ নাম লিখুন"
+                    [(ngModel)]="formData.nameBengali"
+                    name="nameBengali"
+                    class="bengali"
+                  ></app-input>
+
+                  <span class="block"></span>
+
+                  <!-- Contact Number -->
+                  <app-input
+                    label="Contact Number"
+                    type="tel"
+                    placeholder="+880 1xxx-xxxxxx"
+                    [(ngModel)]="formData.contactNumber"
+                    name="contactNumber"
+                    [required]="true"
+                    [error]="getFieldError('contactNumber')"
+                    hint="Include country code if applicable"
+                  ></app-input>
+
+                  <span class="block"></span>
+
+                  <!-- Email (Optional) -->
+                  <app-input
+                    label="Email Address"
+                    type="email"
+                    placeholder="your.email@example.com"
+                    [(ngModel)]="formData.email"
+                    name="email"
+                    hint="Optional but recommended"
+                  ></app-input>
+
+                  <span class="block"></span>
+
+                  <!-- Address -->
+                  <app-textarea
+                    label="Address (English)"
+                    placeholder="Enter your full address"
+                    [(ngModel)]="formData.address"
+                    name="address"
+                    [required]="true"
+                    [error]="getFieldError('address')"
+                    [rows]="3"
+                  ></app-textarea>
+
+                  <span class="block"></span>
+
+                  <app-textarea
+                    label="ঠিকানা (বাংলা)"
+                    placeholder="আপনার সম্পূর্ণ ঠিকানা লিখুন"
+                    [(ngModel)]="formData.addressBengali"
+                    name="addressBengali"
+                    class="bengali"
+                    [rows]="3"
+                  ></app-textarea>
+
+                  <span class="block"></span>
+
+                  <!-- Reason for Joining -->
+                  <app-textarea
+                    label="Why do you want to join our club? (English)"
+                    placeholder="Tell us about your interest in joining..."
+                    [(ngModel)]="formData.reason"
+                    name="reason"
+                    [required]="true"
+                    [error]="getFieldError('reason')"
+                    [rows]="5"
+                    hint="Please share your motivations and what you hope to contribute"
+                  ></app-textarea>
+
+                  <span class="block"></span>
+
+                  <app-textarea
+                    label="আপনি কেন আমাদের ক্লাবে যোগ দিতে চান? (বাংলা)"
+                    placeholder="যোগদানে আপনার আগ্রহ সম্পর্কে আমাদের বলুন..."
+                    [(ngModel)]="formData.reasonBengali"
+                    name="reasonBengali"
+                    class="bengali"
+                    [rows]="5"
+                  ></app-textarea>
+
+                  <!-- Error Message -->
+                  @if (errorMessage) {
+                    <div class="p-4 bg-red-50 border border-red-200 rounded-lg">
+                      <p class="text-red-800 text-sm">{{ errorMessage }}</p>
+                    </div>
+                  }
+
+                  <!-- Submit Button -->
+                  <div class="flex gap-4">
+                    <app-button
+                      type="submit"
+                      variant="primary"
+                      size="lg"
+                      [fullWidth]="true"
+                      [disabled]="isSubmitting"
+                    >
+                      {{ isSubmitting ? (pageContent?.submittingButton || 'Submitting...') : (pageContent?.submitButton || 'Submit Application') }}
+                    </app-button>
+                  </div>
+                </form>
+
+                <!-- What to Expect Section -->
+                <app-what-to-expect
+                  [title]="pageContent?.whatToExpectTitle || 'What to Expect'"
+                  [titleBengali]="pageContent?.whatToExpectTitleBengali || 'কি আশা করা যায়'"
+                  [steps]="pageContent?.expectationSteps || []"
+                ></app-what-to-expect>
+                </div>
+              } @else {
+                <!-- Success Message -->
+                <div class="text-center py-8">
+                  <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <svg class="w-12 h-12 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                  <h3 class="text-2xl font-bold text-gray-900 mb-2">{{ pageContent?.successTitle }}</h3>
+                  <p class="text-xl font-bold text-gray-700 mb-4 bengali">{{ pageContent?.successTitleBengali }}</p>
+                  <p class="text-gray-700 mb-2">{{ pageContent?.successMessage }}</p>
+                  <p class="text-gray-700 mb-4 bengali">{{ pageContent?.successMessageBengali }}</p>
+                  <p class="text-gray-600 mb-2">{{ pageContent?.successDescription }}</p>
+                  <p class="text-gray-600 mb-8 bengali">{{ pageContent?.successDescriptionBengali }}</p>
+                  <app-button variant="primary" (click)="resetForm()">
+                    {{ pageContent?.submitAnotherButton }}
+                  </app-button>
+                </div>
+              }
+            </app-card>
+          </div>
+        </div>
+      </section>
+    </div>

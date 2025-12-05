@@ -1,0 +1,24 @@
+export const DISPLAY_CONSTANTS = {
+  RECENT_ACTIVITIES_COUNT: 3,
+  MEMBER_INITIALS_MAX_LENGTH: 2,
+  AVATAR_SIZES: {
+    SMALL: 24,
+    MEDIUM: 32,
+    LARGE: 48
+  },
+  LINE_CLAMP: {
+    ONE: 1,
+    TWO: 2,
+    THREE: 3,
+    FOUR: 4
+  },
+  MIN_HEIGHTS: {
+    TITLE_TWO_LINES: '3.5rem',
+    TITLE_ONE_LINE: '2rem',
+    DESCRIPTION_THREE_LINES: '4.5rem',
+    DESCRIPTION_FOUR_LINES: '6.5rem',
+    DESCRIPTION_BENGALI_THREE: '4.2rem',
+    DESCRIPTION_BENGALI_TWO: '2.5rem'
+  }
+} as const;
+
