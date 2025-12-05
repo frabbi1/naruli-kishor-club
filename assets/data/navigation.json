@@ -1,0 +1,63 @@
+{
+  "header": {
+    "links": [
+      {
+        "path": "/",
+        "label": "Home",
+        "labelBengali": "হোম",
+        "exact": true
+      },
+      {
+        "path": "/members",
+        "label": "Members",
+        "labelBengali": "সদস্যরা",
+        "exact": false
+      },
+      {
+        "path": "/activities",
+        "label": "Activities",
+        "labelBengali": "কার্যক্রম",
+        "exact": false
+      },
+      {
+        "path": "/join",
+        "label": "Join Our Club",
+        "labelBengali": "আমাদের সাথে যোগ দিন",
+        "exact": false,
+        "isPrimary": true
+      }
+    ],
+    "mobileMenuAriaLabel": "Toggle menu",
+    "mobileMenuAriaLabelBengali": "মেনু টগল করুন"
+  },
+  "footer": {
+    "sections": {
+      "about": {
+        "title": "About",
+        "titleBengali": "সম্পর্কে"
+      },
+      "quickLinks": {
+        "title": "Quick Links",
+        "titleBengali": "দ্রুত লিংক"
+      },
+      "contact": {
+        "title": "Contact Us",
+        "titleBengali": "যোগাযোগ করুন"
+      }
+    },
+    "copyright": {
+      "text": "All rights reserved.",
+      "textBengali": "সর্বস্বত্ব সংরক্ষিত।",
+      "established": "Established",
+      "establishedBengali": "প্রতিষ্ঠিত"
+    },
+    "socialMedia": {
+      "ariaLabels": {
+        "facebook": "Facebook",
+        "twitter": "Twitter",
+        "instagram": "Instagram"
+      }
+    }
+  }
+}
+

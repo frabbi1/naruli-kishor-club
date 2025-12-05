@@ -1,0 +1,325 @@
+[
+  {
+    "id": "1",
+    "title": "Annual Sports Tournament 2025",
+    "titleBengali": "বার্ষিক ক্রীড়া প্রতিযোগিতা ২০২৫",
+    "shortDescription": "A grand sports event bringing together youth from across the region to compete in various sports disciplines.",
+    "shortDescriptionBengali": "একটি বিশাল ক্রীড়া ইভেন্ট যা বিভিন্ন ক্রীড়া শাখায় প্রতিযোগিতার জন্য অঞ্চল জুড়ে যুবকদের একত্রিত করে।",
+    "fullDescription": "Our Annual Sports Tournament is the biggest sporting event in the region, featuring competitions in cricket, football, badminton, and athletics. The event promotes physical fitness, team spirit, and healthy competition among youth.",
+    "fullDescriptionBengali": "আমাদের বার্ষিক ক্রীড়া প্রতিযোগিতা অঞ্চলের সবচেয়ে বড় ক্রীড়া ইভেন্ট, যেখানে ক্রিকেট, ফুটবল, ব্যাডমিন্টন এবং অ্যাথলেটিক্সে প্রতিযোগিতা রয়েছে। ইভেন্টটি শারীরিক সুস্থতা, দলীয় মনোভাব এবং যুবকদের মধ্যে স্বাস্থ্যকর প্রতিযোগিতা প্রচার করে।",
+    "coverPhoto": "/assets/images/activities/sports-2025-cover.jpg",
+    "photos": [
+      "/assets/images/activities/sports-2025-1.jpg",
+      "/assets/images/activities/sports-2025-2.jpg",
+      "/assets/images/activities/sports-2025-3.jpg",
+      "/assets/images/activities/sports-2025-4.jpg"
+    ],
+    "date": "2025-03-15",
+    "type": "future",
+    "location": "Naruli Sports Ground",
+    "locationBengali": "নারুলি ক্রীড়া মাঠ",
+    "sections": [
+      {
+        "id": "s1",
+        "title": "Event Schedule",
+        "titleBengali": "ইভেন্ট সময়সূচী",
+        "content": "The tournament will run for three days with different sports on each day. Cricket on Day 1, Football on Day 2, and other sports on Day 3.",
+        "contentBengali": "প্রতিযোগিতাটি তিন দিন ধরে চলবে প্রতিটি দিনে বিভিন্ন খেলাধুলা সহ। দিন ১-এ ক্রিকেট, দিন ২-এ ফুটবল এবং দিন ৩-এ অন্যান্য খেলা।",
+        "order": 1
+      },
+      {
+        "id": "s2",
+        "title": "Registration",
+        "titleBengali": "নিবন্ধন",
+        "content": "Teams can register by February 28, 2025. Contact the club office for registration forms.",
+        "contentBengali": "দলগুলি ২৮ ফেব্রুয়ারি ২০২৫ এর মধ্যে নিবন্ধন করতে পারে। নিবন্ধন ফর্মের জন্য ক্লাব অফিসের সাথে যোগাযোগ করুন।",
+        "order": 2
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "title": "Cultural Night 2024",
+    "titleBengali": "সাংস্কৃতিক রাত্রি ২০২৪",
+    "shortDescription": "An evening celebrating Bengali culture with music, dance, and drama performances.",
+    "shortDescriptionBengali": "সঙ্গীত, নৃত্য এবং নাট্য পরিবেশনার সাথে বাংলা সংস্কৃতি উদযাপনের একটি সন্ধ্যা।",
+    "fullDescription": "Our Cultural Night showcases the rich heritage of Bengali culture through various performances including traditional music, dance, poetry recitation, and theatrical plays. Local artists and club members participate to create a memorable evening.",
+    "fullDescriptionBengali": "আমাদের সাংস্কৃতিক রাত্রি ঐতিহ্যবাহী সঙ্গীত, নৃত্য, কবিতা আবৃত্তি এবং নাট্য নাটক সহ বিভিন্ন পরিবেশনার মাধ্যমে বাংলা সংস্কৃতির সমৃদ্ধ ঐতিহ্য প্রদর্শন করে। স্থানীয় শিল্পী এবং ক্লাব সদস্যরা একটি স্মরণীয় সন্ধ্যা তৈরি করতে অংশগ্রহণ করেন।",
+    "coverPhoto": "/assets/images/activities/cultural-2024-cover.jpg",
+    "photos": [
+      "/assets/images/activities/cultural-2024-1.jpg",
+      "/assets/images/activities/cultural-2024-2.jpg",
+      "/assets/images/activities/cultural-2024-3.jpg"
+    ],
+    "date": "2024-11-20",
+    "type": "past",
+    "location": "Club Auditorium",
+    "locationBengali": "ক্লাব মিলনায়তন",
+    "sections": [
+      {
+        "id": "s1",
+        "title": "Highlights",
+        "titleBengali": "হাইলাইটস",
+        "content": "The evening featured mesmerizing performances by local artists, traditional Baul music, and a theatrical adaptation of a classic Bengali play.",
+        "contentBengali": "সন্ধ্যায় স্থানীয় শিল্পীদের মন্ত্রমুগ্ধকর পরিবেশনা, ঐতিহ্যবাহী বাউল সঙ্গীত এবং একটি ক্লাসিক বাংলা নাটকের নাট্য রূপান্তর ছিল।",
+        "images": [
+          "/assets/images/activities/cultural-2024-performance-1.jpg",
+          "/assets/images/activities/cultural-2024-performance-2.jpg"
+        ],
+        "order": 1
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "title": "Blood Donation Camp",
+    "titleBengali": "রক্তদান শিবির",
+    "shortDescription": "Regular blood donation drives to support local hospitals and save lives.",
+    "shortDescriptionBengali": "স্থানীয় হাসপাতালগুলিকে সমর্থন এবং জীবন বাঁচাতে নিয়মিত রক্তদান কর্মসূচি।",
+    "fullDescription": "We organize quarterly blood donation camps in partnership with local hospitals. These camps have collected thousands of units of blood, helping save countless lives in our community.",
+    "fullDescriptionBengali": "আমরা স্থানীয় হাসপাতালগুলির সাথে অংশীদারিত্বে ত্রৈমাসিক রক্তদান শিবির আয়োজন করি। এই শিবিরগুলি হাজার হাজার ইউনিট রক্ত সংগ্রহ করেছে, যা আমাদের সমাজে অগণিত জীবন বাঁচাতে সাহায্য করেছে।",
+    "coverPhoto": "/assets/images/activities/blood-donation-cover.jpg",
+    "photos": [
+      "/assets/images/activities/blood-donation-1.jpg",
+      "/assets/images/activities/blood-donation-2.jpg"
+    ],
+    "date": "2024-12-01",
+    "type": "current",
+    "location": "Club Premises",
+    "locationBengali": "ক্লাব প্রাঙ্গণ",
+    "sections": [
+      {
+        "id": "s1",
+        "title": "Impact",
+        "titleBengali": "প্রভাব",
+        "content": "Since 2010, our blood donation camps have collected over 5,000 units of blood, directly contributing to emergency medical care in the region.",
+        "contentBengali": "২০১০ সাল থেকে, আমাদের রক্তদান শিবিরগুলি ৫,০০০ ইউনিটেরও বেশি রক্ত সংগ্রহ করেছে, যা অঞ্চলে জরুরি চিকিৎসা সেবায় সরাসরি অবদান রাখছে।",
+        "order": 1
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "title": "Education Support Program",
+    "titleBengali": "শিক্ষা সহায়তা কর্মসূচী",
+    "shortDescription": "Providing educational support and scholarships to underprivileged students.",
+    "shortDescriptionBengali": "সুবিধাবঞ্চিত শিক্ষার্থীদের শিক্ষা সহায়তা এবং বৃত্তি প্রদান।",
+    "fullDescription": "Our Education Support Program provides free tutoring, study materials, and scholarships to deserving students from economically challenged backgrounds. We believe education is the key to breaking the cycle of poverty.",
+    "fullDescriptionBengali": "আমাদের শিক্ষা সহায়তা কর্মসূচী অর্থনৈতিকভাবে চ্যালেঞ্জিত পটভূমির যোগ্য শিক্ষার্থীদের বিনামূল্যে শিক্ষকতা, অধ্যয়ন সামগ্রী এবং বৃত্তি প্রদান করে। আমরা বিশ্বাস করি যে শিক্ষা দারিদ্র্যের চক্র ভাঙার চাবিকাঠি।",
+    "coverPhoto": "/assets/images/activities/education-cover.jpg",
+    "photos": [
+      "/assets/images/activities/education-1.jpg",
+      "/assets/images/activities/education-2.jpg",
+      "/assets/images/activities/education-3.jpg"
+    ],
+    "date": "2024-01-01",
+    "type": "current",
+    "location": "Various Schools",
+    "locationBengali": "বিভিন্ন বিদ্যালয়",
+    "sections": [
+      {
+        "id": "s1",
+        "title": "Program Details",
+        "titleBengali": "কর্মসূচীর বিবরণ",
+        "content": "We provide support to 100+ students annually through scholarships, free books, and tutoring sessions conducted by volunteer teachers.",
+        "contentBengali": "আমরা বৃত্তি, বিনামূল্যে বই এবং স্বেচ্ছাসেবক শিক্ষকদের দ্বারা পরিচালিত টিউশন সেশনের মাধ্যমে বার্ষিক ১০০+ শিক্ষার্থীকে সহায়তা প্রদান করি।",
+        "order": 1
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "title": "Winter Blanket Distribution",
+    "titleBengali": "শীতকালীন কম্বল বিতরণ",
+    "shortDescription": "Annual winter relief program distributing blankets and warm clothes to those in need.",
+    "shortDescriptionBengali": "প্রয়োজনীয় ব্যক্তিদের কম্বল এবং উষ্ণ পোশাক বিতরণ করে বার্ষিক শীতকালীন 구ত্রাণ কর্মসূচী।",
+    "fullDescription": "Every winter, we reach out to the underprivileged sections of our community, providing warm blankets, clothes, and other necessities to help them cope with the cold season.",
+    "fullDescriptionBengali": "প্রতি শীতে, আমরা আমাদের সমাজের সুবিধাবঞ্চিত অংশগুলিতে পৌঁছাই, শীতকালে মোকাবেলা করতে তাদের সাহায্য করার জন্য উষ্ণ কম্বল, পোশাক এবং অন্যান্য প্রয়োজনীয়তা প্রদান করি।",
+    "coverPhoto": "/assets/images/activities/winter-relief-cover.jpg",
+    "photos": [],
+    "date": "2024-12-25",
+    "type": "past",
+    "location": "Various Villages",
+    "locationBengali": "বিভিন্ন গ্রাম",
+    "sections": [
+      {
+        "id": "s1",
+        "title": "Distribution Details",
+        "titleBengali": "বিতরণের বিবরণ",
+        "content": "This year, we distributed 500 blankets and 200 sets of warm clothing to families across 10 villages.",
+        "contentBengali": "এই বছর, আমরা ১০টি গ্রাম জুড়ে পরিবারগুলিতে ৫০০টি কম্বল এবং ২০০ সেট উষ্ণ পোশাক বিতরণ করেছি।",
+        "order": 1
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "title": "Youth Leadership Workshop",
+    "titleBengali": "যুব নেতৃত্ব কর্মশালা",
+    "shortDescription": "Empowering young minds with leadership skills and personal development training.",
+    "shortDescriptionBengali": "নেতৃত্বের দক্ষতা এবং ব্যক্তিগত উন্নয়ন প্রশিক্ষণের সাথে তরুণ মনকে ক্ষমতায়ন করা।",
+    "fullDescription": "A comprehensive workshop series focusing on leadership development, communication skills, team building, and personal growth for youth aged 15-25.",
+    "fullDescriptionBengali": "১৫-২৫ বছর বয়সী যুবকদের জন্য নেতৃত্ব উন্নয়ন, যোগাযোগ দক্ষতা, দল গঠন এবং ব্যক্তিগত বৃদ্ধির উপর একটি ব্যাপক কর্মশালা সিরিজ।",
+    "coverPhoto": "/assets/images/activities/leadership-cover.jpg",
+    "photos": [],
+    "date": "2025-02-10",
+    "type": "future",
+    "location": "Club Conference Hall",
+    "locationBengali": "ক্লাব সম্মেলন হল",
+    "sections": [
+      {
+        "id": "s1",
+        "title": "Workshop Modules",
+        "titleBengali": "কর্মশালা মডিউল",
+        "content": "The workshop includes sessions on public speaking, team management, conflict resolution, and career planning.",
+        "contentBengali": "কর্মশালায় জনসাধারণের বক্তৃতা, দল ব্যবস্থাপনা, দ্বন্দ্ব সমাধান এবং কর্মজীবন পরিকল্পনার সেশন অন্তর্ভুক্ত রয়েছে।",
+        "order": 1
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "title": "Tree Plantation Drive 2024",
+    "titleBengali": "বৃক্ষরোপণ অভিযান ২০২৪",
+    "shortDescription": "Environmental initiative to plant trees and create awareness about climate change.",
+    "shortDescriptionBengali": "গাছ রোপণ এবং জলবায়ু পরিবর্তন সম্পর্কে সচেতনতা তৈরির পরিবেশগত উদ্যোগ।",
+    "fullDescription": "Our annual tree plantation drive aims to combat climate change by planting indigenous trees in and around our community. This year, we successfully planted over 1,000 saplings.",
+    "fullDescriptionBengali": "আমাদের বার্ষিক বৃক্ষরোপণ অভিযান আমাদের সমাজে এবং তার আশেপাশে দেশীয় গাছ রোপণ করে জলবায়ু পরিবর্তনের বিরুদ্ধে লড়াই করার লক্ষ্য রাখে। এই বছর, আমরা সফলভাবে ১,০০০টিরও বেশি চারা রোপণ করেছি।",
+    "coverPhoto": "/assets/images/activities/tree-plantation-cover.jpg",
+    "photos": [],
+    "date": "2024-07-15",
+    "type": "past",
+    "location": "Naruli Village",
+    "locationBengali": "নারুলি গ্রাম",
+    "sections": []
+  },
+  {
+    "id": "8",
+    "title": "Health Awareness Camp",
+    "titleBengali": "স্বাস্থ্য সচেতনতা শিবির",
+    "shortDescription": "Free health checkups and awareness programs on preventive healthcare.",
+    "shortDescriptionBengali": "বিনামূল্যে স্বাস্থ্য পরীক্ষা এবং প্রতিরোধমূলক স্বাস্থ্যসেবা সম্পর্কে সচেতনতা কর্মসূচী।",
+    "fullDescription": "Regular health camps providing free medical checkups, diabetes screening, blood pressure monitoring, and health education sessions by qualified doctors.",
+    "fullDescriptionBengali": "যোগ্য ডাক্তারদের দ্বারা বিনামূল্যে চিকিৎসা পরীক্ষা, ডায়াবেটিস স্ক্রীনিং, রক্তচাপ পর্যবেক্ষণ এবং স্বাস্থ্য শিক্ষা সেশন প্রদানকারী নিয়মিত স্বাস্থ্য শিবির।",
+    "coverPhoto": "/assets/images/activities/health-camp-cover.jpg",
+    "photos": [],
+    "date": "2024-10-05",
+    "type": "past",
+    "location": "Club Health Center",
+    "locationBengali": "ক্লাব স্বাস্থ্য কেন্দ্র",
+    "sections": []
+  },
+  {
+    "id": "9",
+    "title": "Computer Literacy Program",
+    "titleBengali": "কম্পিউটার সাক্ষরতা কর্মসূচী",
+    "shortDescription": "Teaching basic computer skills to students and adults in the community.",
+    "shortDescriptionBengali": "সমাজের শিক্ষার্থী এবং প্রাপ্তবয়স্কদের মৌলিক কম্পিউটার দক্ষতা শেখানো।",
+    "fullDescription": "A comprehensive program offering free computer training, covering basics of MS Office, internet usage, email, and digital literacy to bridge the digital divide.",
+    "fullDescriptionBengali": "ডিজিটাল বিভাজন সেতু করতে এমএস অফিস, ইন্টারনেট ব্যবহার, ইমেল এবং ডিজিটাল সাক্ষরতার মৌলিক বিষয়গুলি কভার করে বিনামূল্যে কম্পিউটার প্রশিক্ষণ প্রদানকারী একটি ব্যাপক কর্মসূচী।",
+    "coverPhoto": "/assets/images/activities/computer-training-cover.jpg",
+    "photos": [],
+    "date": "2024-06-01",
+    "type": "current",
+    "location": "Club Computer Lab",
+    "locationBengali": "ক্লাব কম্পিউটার ল্যাব",
+    "sections": []
+  },
+  {
+    "id": "10",
+    "title": "Independence Day Celebration",
+    "titleBengali": "স্বাধীনতা দিবস উদযাপন",
+    "shortDescription": "Patriotic celebration with flag hoisting, cultural programs, and community gathering.",
+    "shortDescriptionBengali": "পতাকা উত্তোলন, সাংস্কৃতিক কর্মসূচী এবং সম্প্রদায় সমাবেশের সাথে দেশপ্রেমিক উদযাপন।",
+    "fullDescription": "Annual Independence Day celebration featuring flag hoisting ceremony, patriotic songs, cultural performances, and distribution of sweets to children.",
+    "fullDescriptionBengali": "পতাকা উত্তোলন অনুষ্ঠান, দেশাত্মবোধক গান, সাংস্কৃতিক পরিবেশনা এবং শিশুদের মিষ্টি বিতরণ সহ বার্ষিক স্বাধীনতা দিবস উদযাপন।",
+    "coverPhoto": "/assets/images/activities/independence-day-cover.jpg",
+    "photos": [],
+    "date": "2024-08-15",
+    "type": "past",
+    "location": "Club Ground",
+    "locationBengali": "ক্লাব মাঠ",
+    "sections": []
+  },
+  {
+    "id": "11",
+    "title": "Senior Citizens Welfare Program",
+    "titleBengali": "জ্যেষ্ঠ নাগরিক কল্যাণ কর্মসূচী",
+    "shortDescription": "Monthly gatherings and support services for senior members of our community.",
+    "shortDescriptionBengali": "আমাদের সমাজের জ্যেষ্ঠ সদস্যদের জন্য মাসিক সমাবেশ এবং সহায়তা সেবা।",
+    "fullDescription": "Regular monthly meetings for senior citizens featuring health talks, entertainment programs, social interaction, and assistance with government schemes and healthcare.",
+    "fullDescriptionBengali": "স্বাস্থ্য আলোচনা, বিনোদন কর্মসূচী, সামাজিক মিথস্ক্রিয়া এবং সরকারি প্রকল্প ও স্বাস্থ্যসেবায় সহায়তা সহ জ্যেষ্ঠ নাগরিকদের জন্য নিয়মিত মাসিক সভা।",
+    "coverPhoto": "/assets/images/activities/senior-citizens-cover.jpg",
+    "photos": [],
+    "date": "2024-09-20",
+    "type": "current",
+    "location": "Club Community Hall",
+    "locationBengali": "ক্লাব সম্প্রদায় হল",
+    "sections": []
+  },
+  {
+    "id": "12",
+    "title": "Women Empowerment Workshop",
+    "titleBengali": "নারী ক্ষমতায়ন কর্মশালা",
+    "shortDescription": "Skill development and entrepreneurship training for women in the community.",
+    "shortDescriptionBengali": "সমাজে মহিলাদের জন্য দক্ষতা উন্নয়ন এবং উদ্যোক্তা প্রশিক্ষণ।",
+    "fullDescription": "Comprehensive workshops on vocational training, financial literacy, legal rights awareness, and entrepreneurship development to empower women economically and socially.",
+    "fullDescriptionBengali": "অর্থনৈতিক এবং সামাজিকভাবে মহিলাদের ক্ষমতায়নের জন্য বৃত্তিমূলক প্রশিক্ষণ, আর্থিক সাক্ষরতা, আইনি অধিকার সচেতনতা এবং উদ্যোক্তা উন্নয়নের ব্যাপক কর্মশালা।",
+    "coverPhoto": "/assets/images/activities/women-empowerment-cover.jpg",
+    "photos": [],
+    "date": "2025-03-08",
+    "type": "future",
+    "location": "Club Training Center",
+    "locationBengali": "ক্লাব প্রশিক্ষণ কেন্দ্র",
+    "sections": []
+  },
+  {
+    "id": "13",
+    "title": "Annual Picnic 2024",
+    "titleBengali": "বার্ষিক পিকনিক ২০২৪",
+    "shortDescription": "Fun-filled day trip for club members and their families to strengthen community bonds.",
+    "shortDescriptionBengali": "সম্প্রদায়ের বন্ধন শক্তিশালী করতে ক্লাব সদস্য এবং তাদের পরিবারের জন্য মজাপূর্ণ দিন ভ্রমণ।",
+    "fullDescription": "Annual picnic to a scenic location with games, cultural activities, traditional food, and entertainment for all age groups, promoting family bonding and community spirit.",
+    "fullDescriptionBengali": "সব বয়সের গ্রুপের জন্য গেমস, সাংস্কৃতিক কার্যক্রম, ঐতিহ্যবাহী খাবার এবং বিনোদন সহ একটি মনোরম স্থানে বার্ষিক পিকনিক, পারিবারিক বন্ধন এবং সম্প্রদায়ের চেতনা প্রচার করে।",
+    "coverPhoto": "/assets/images/activities/picnic-2024-cover.jpg",
+    "photos": [],
+    "date": "2024-03-20",
+    "type": "past",
+    "location": "Digha Beach",
+    "locationBengali": "দীঘা সৈকত",
+    "sections": []
+  },
+  {
+    "id": "14",
+    "title": "Digital India Awareness Drive",
+    "titleBengali": "ডিজিটাল ইন্ডিয়া সচেতনতা অভিযান",
+    "shortDescription": "Educating community about digital payment systems and online government services.",
+    "shortDescriptionBengali": "ডিজিটাল পেমেন্ট সিস্টেম এবং অনলাইন সরকারি সেবা সম্পর্কে সম্প্রদায়কে শিক্ষিত করা।",
+    "fullDescription": "Initiative to promote digital literacy, teaching people how to use UPI payments, e-wallets, online banking, and access various government services digitally.",
+    "fullDescriptionBengali": "ডিজিটাল সাক্ষরতা প্রচার করার উদ্যোগ, মানুষকে ইউপিআই পেমেন্ট, ই-ওয়ালেট, অনলাইন ব্যাংকিং ব্যবহার করতে এবং বিভিন্ন সরকারি সেবা ডিজিটালভাবে অ্যাক্সেস করতে শেখানো।",
+    "coverPhoto": "/assets/images/activities/digital-india-cover.jpg",
+    "photos": [],
+    "date": "2024-11-10",
+    "type": "past",
+    "location": "Multiple Locations",
+    "locationBengali": "একাধিক স্থান",
+    "sections": []
+  },
+  {
+    "id": "15",
+    "title": "Chess Tournament 2025",
+    "titleBengali": "দাবা প্রতিযোগিতা ২০২৫",
+    "shortDescription": "Inter-club chess championship for players of all skill levels.",
+    "shortDescriptionBengali": "সব দক্ষতা স্তরের খেলোয়াড়দের জন্য আন্তঃক্লাব দাবা চ্যাম্পিয়নশিপ।",
+    "fullDescription": "Annual chess tournament featuring multiple categories based on age and skill level, promoting strategic thinking and sportsmanship among youth and adults.",
+    "fullDescriptionBengali": "বয়স এবং দক্ষতা স্তরের উপর ভিত্তি করে একাধিক বিভাগ সহ বার্ষিক দাবা প্রতিযোগিতা, যুব এবং প্রাপ্তবয়স্কদের মধ্যে কৌশলগত চিন্তাভাবনা এবং ক্রীড়াশীলতা প্রচার করে।",
+    "coverPhoto": "/assets/images/activities/chess-tournament-cover.jpg",
+    "photos": [],
+    "date": "2025-04-20",
+    "type": "future",
+    "location": "Club Indoor Stadium",
+    "locationBengali": "ক্লাব ইনডোর স্টেডিয়াম",
+    "sections": []
+  }
+]
+
